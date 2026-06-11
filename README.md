@@ -21,39 +21,41 @@ pip install -U "yt-dlp[default]"
 
 ```bash
 # Single video
-python youtube_downloader.py "https://www.youtube.com/watch?v=VIDEO_ID"
+python ytb_dlder.py "https://www.youtube.com/watch?v=VIDEO_ID"
 
 # Full playlist
-python youtube_downloader.py "PLAYLIST_URL" --playlist
+python ytb_dlder.py "PLAYLIST_URL" --playlist
 
 # Limit quality and choose output directory
-python youtube_downloader.py "URL" --output ./my_videos --quality 720
+python ytb_dlder.py "URL" --output ./my_videos --quality 720
 
 # Throttle download speed (recommended for large playlists)
-python youtube_downloader.py "URL" --playlist --rate-limit 5M
+python ytb_dlder.py "URL" --playlist --rate-limit 5M
 
 # Interactive mode (prompted for URL)
-python youtube_downloader.py
+python ytb_dlder.py
 ```
 
 ## Options
 
-| Flag | Short | Default | Description |
-|------|-------|---------|-------------|
-| `--output` | `-o` | `./downloads` | Directory where files are saved |
-| `--quality` | `-q` | best available | Maximum video height (e.g. `1080`, `720`, `480`) |
-| `--playlist` | `-p` | — | Download the entire playlist |
-| `--rate-limit` | `-r` | — | Cap download speed (e.g. `5M`, `500K`) |
+| Flag           | Short | Default        | Description                                      |
+| -------------- | ----- | -------------- | ------------------------------------------------ |
+| `--output`     | `-o`  | `./downloads`  | Directory where files are saved                  |
+| `--quality`    | `-q`  | best available | Maximum video height (e.g. `1080`, `720`, `480`) |
+| `--playlist`   | `-p`  | —              | Download the entire playlist                     |
+| `--rate-limit` | `-r`  | —              | Cap download speed (e.g. `5M`, `500K`)           |
 
 ## Output structure
 
 Single video:
+
 ```
 downloads/
   Video Title [VIDEO_ID].mp4
 ```
 
 Playlist (`--playlist`):
+
 ```
 downloads/
   Playlist Title/

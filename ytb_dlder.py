@@ -14,10 +14,10 @@ Requirements:
     support: brew install deno
 
 Usage:
-    python youtube_downloader.py "https://www.youtube.com/watch?v=VIDEO_ID"
-    python youtube_downloader.py "PLAYLIST_URL" --playlist
-    python youtube_downloader.py "URL" --output ./my_videos --quality 720
-    python youtube_downloader.py            # interactive mode
+    python ytb_dlder.py "https://www.youtube.com/watch?v=VIDEO_ID"
+    python ytb_dlder.py "PLAYLIST_URL" --playlist
+    python ytb_dlder.py "URL" --output ./my_videos --quality 720
+    python ytb_dlder.py            # interactive mode
 """
 
 import argparse
